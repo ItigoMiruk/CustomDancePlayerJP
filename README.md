@@ -1,2 +1,2 @@
-# CustomDancePlayer-
+# CustomDancePlayerJP
 MateEngine-CustomDancePlayerの非公式日本語化
